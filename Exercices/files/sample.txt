@@ -1,0 +1,17 @@
+# Mission : implémenter le design « AppliJuges Backoffice » dans notre app existante
+
+## Contexte
+AppliJuges est un backoffice d'organisation de compétitions de danse (Breaking, Hip-hop, Afro, Krump, All Style). L'organisatrice crée des compétitions, invite des juges, inscrit des compétiteurs, planifie les battles par table, puis suit le jugement et les résultats en direct.
+Le design a été conçu dans Magic Patterns (React 18 + Tailwind CSS v4 + lucide-react). Reproduis-le fidèlement dans notre codebase en respectant nos conventions.
+
+**Stack du projet :** [React / Vite / Next ? version] · [react-router-dom ?] · [gestion d'état/données : React Query, Redux… ?] · [API existante : base URL, auth]
+**Règle absolue :** les routes existantes ne changent pas. Réutilise nos composants et hooks existants avant d'en créer.
+
+## Étape 0 : avant de coder
+1. Parcours le repo et résume-moi en 10 lignes : structure des dossiers, routing, système de styles, composants UI existants, couche API.
+2. Propose un plan en étapes (tokens → shell → composants UI → écrans). Attends ma validation avant de coder.
+
+## 1. Design tokens (Tailwind v4, `@theme`)
+Polices : **Inter** (400/500/600/700) pour le texte, **Barlow Condensed** (600/700/800) pour les titres d'affichage et le logo (`font-display`).
+
+Les couleurs passent par des variables CSS qui changent selon le thème .

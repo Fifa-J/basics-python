@@ -1,8 +1,12 @@
-mot = "programmation"
+sequences = input("Entre le mot: ")
+
+#Split les sequences de mot
+mots = sequences.split()
 
 occurrences = {}
 
-for lettre in mot:
+for lettre in mots:
+    lettre = lettre.lower()
     if lettre in occurrences:
         occurrences[lettre] += 1
     else:

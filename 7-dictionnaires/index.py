@@ -9,6 +9,10 @@ print(annuaire['Fifalian Jonathane'])
 
 # Nous pouvons stocker des objets imbriqués et y accéder sans problème
 
+# Ajouter nouveau element dans dict , on mettr a jour
+annuaire["Naivo"] = '0343456780'
+annuaire["Paul Joseph"] = '0340678902'
+
 personne = {
     'adresse' : {
         'ville' : 'Nice',

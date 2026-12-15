@@ -1,7 +1,7 @@
 import os
 
 # File to store tasks
-FILE_NAME = "tasks.txt"
+FILE_NAME = "5"
 
 # Load tasks from file
 def load_tasks():

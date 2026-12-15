@@ -3,8 +3,8 @@ age_text = str(age)
 print(age_text)       
 print(type(age_text))    
 
-# f-strings (Formatted String Literals)
-name = "Jonathane" 
+# f-strings (Formatted String Literals) ou Formatage
+name = "Fidele Jonathane" 
 age = 30
 message = f"Je m'appelle {name} et j'ai {age} ans."
 
@@ -23,11 +23,11 @@ print(name[-1])
 # Slicing permet de récupérer une partie d'une chaîne de caractères.
 # Syntaxe : chaine[debut:fin]    
 
-print(name[0:4])
+print(name[0:5])
 
 # commence au début jusqu'à l'index  exclu.
 
-print(name[:3])
+print(name[:6])
 
 # commence à l'index 2 jusqu'à la fin.
 
@@ -36,6 +36,10 @@ print(name[4:])
 # récupère toute la chaîne.
 
 print(name[:])
+
+# lecture depuis dernier chaine
+print(name[-9:])
+
 
 # Utiliser un pas (Step)
 # Le slicing accepte un troisième paramètre : le pas.
@@ -59,7 +63,7 @@ messageSplit = "Bonjour tout le monde"
 mots = messageSplit.split()
 print(mots)
 
-# peux également préciser le séparateur 
+# peux également préciser le séparateur (ou delimiteur)
 
 date = "11/11/2026"
 resultat = date.split("/")
@@ -82,4 +86,10 @@ print(resultat) # Python, JavaScript, TypeScript
 
 message = "Bonjour Python"
 print(len(message))  # 14    
+
+# strip pour supprimer espace
+messy = "             Python,   classe,          "
+cleaned_text = messy.strip()
+print(cleaned_text)
+
          
