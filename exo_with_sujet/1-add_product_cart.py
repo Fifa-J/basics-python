@@ -1,24 +1,25 @@
-# Énoncé : Ajouter un produit dans un panier
-# Imagine que tu développes une application e-commerce.
+"""
+Énoncé : Ajouter un produit dans un panier
+Imagine que tu développes une application e-commerce.
 
-# Tu disposes d'un panier contenant plusieurs produits. 
-# Tu dois créer une fonction addProduct() qui permet d'ajouter un nouveau produit au panier.
+Tu disposes d'un panier contenant plusieurs produits. 
+Tu dois créer une fonction addProduct() qui permet d'ajouter un nouveau produit au panier.
 
-# Données initiales :
+Données initiales :
 
-# const cart = [
-#     { id: 1, name: "Clavier", price: 50 },
-#     { id: 2, name: "Souris", price: 20 }
-# ];
+const cart = [
+    { id: 1, name: "Clavier", price: 50 },
+    { id: 2, name: "Souris", price: 20 }
+];
 
-# Appel de la fonction :
+Appel de la fonction :
 
-# addProduct(cart, {
-#     id: 3,
-#     name: "Écran",
-#     price: 150
-# });
-
+addProduct(cart, {
+    id: 3,
+    name: "Écran",
+    price: 150
+});
+"""
 
 # Résultat attendu :
 # [

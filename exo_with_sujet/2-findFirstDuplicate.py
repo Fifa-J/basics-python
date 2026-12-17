@@ -1,9 +1,10 @@
-# Exercice : trouver le premier élément répété dans un tableau.
-# Parcourez le tableau de gauche à droite et renvoyez le premier élément
-# dont une occurrence a déjà été rencontrée. S'il n'y a aucun doublon,
-# renvoyez null.
-# Exemples : ["a", "b", "a"] renvoie "a" ; [1, 2, 3] renvoie null.
-
+"""
+Exercice : trouver le premier élément répété dans un tableau.
+Parcourez le tableau de gauche à droite et renvoyez le premier élément
+dont une occurrence a déjà été rencontrée. S'il n'y a aucun doublon,
+renvoyez null.
+Exemples : ["a", "b", "a"] renvoie "a" ; [1, 2, 3] renvoie null.
+"""
 def find_first_duplicate(arr):
     seen = set()
     for item in arr:

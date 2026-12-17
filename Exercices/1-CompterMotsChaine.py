@@ -12,13 +12,15 @@ for lettre, nombre in nombres_occurences.items():
     print(f"{lettre} : {nombre}")
 
 
-# Comprendre le fonctionnement
-# 1. occurrences = {} : on crée un dictionnaire vide pour stocker les lettres et leurs occurrences.
-# 2. for lettre in chaine : on parcourt chaque caractère de la chaîne.
-# 3. if lettre in occurrences : on vérifie si la lettre existe déjà comme clé dans le dictionnaire.
-# 4. occurrences[lettre] += 1 : si elle existe, on incrémente son compteur.
-# 5. else : si elle n'existe pas, on l'ajoute avec une valeur initiale de 1.
-# 6. .items() : permet de parcourir les clés et les valeurs du dictionnaire.
+""""
+Comprendre le fonctionnement
+1. occurrences = {} : on crée un dictionnaire vide pour stocker les lettres et leurs occurrences.
+2. for lettre in chaine : on parcourt chaque caractère de la chaîne.
+3. if lettre in occurrences : on vérifie si la lettre existe déjà comme clé dans le dictionnaire.
+4. occurrences[lettre] += 1 : si elle existe, on incrémente son compteur.
+5. else : si elle n'existe pas, on l'ajoute avec une valeur initiale de 1.
+6. .items() : permet de parcourir les clés et les valeurs du dictionnaire.
+""""
 
 
 #### Rapele
